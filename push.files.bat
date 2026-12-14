@@ -1,3 +1,3 @@
 git add .
-git commit -m "Fix workflow"
+git commit -m "Publish APK as release"
 git push
